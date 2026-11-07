@@ -8,7 +8,7 @@
   <meta name="description" content="あなたの携帯ゲームを、iPhone で。すべての機種を無料で。広告なし。Emura は App Store に近日登場します。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Emura：あなたの携帯ゲームを、iPhone で">
-  <meta property="og:description" content="すべての機種を無料で。広告なし。携帯ゲーム機のゲームを iPhone と iPad で。パブリックベータは近日公開。">
+  <meta property="og:description" content="すべての機種を無料で。広告なし。携帯ゲーム機のゲームを iPhone と iPad で。パブリックベータ公開中。">
   <meta property="og:url" content="https://emuraapp.com/ja/">
   <meta property="og:image" content="https://emuraapp.com/assets/social.png">
   <meta property="og:image:width" content="1200">
@@ -23,6 +23,8 @@
   <link rel="alternate" hreflang="es" href="https://emuraapp.com/es/">
   <link rel="alternate" hreflang="pt-BR" href="https://emuraapp.com/pt-BR/">
   <link rel="alternate" hreflang="ja" href="https://emuraapp.com/ja/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://emuraapp.com/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://emuraapp.com/zh-Hant/">
   <link rel="alternate" hreflang="x-default" href="https://emuraapp.com/">
   <!-- /i18n -->
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -269,7 +271,8 @@
     .arrow.prev { left: 14px; } .arrow.next { right: 14px; }
     .arrow:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     @media (max-width: 760px) {
-      .card { grid-template-columns: 1fr; grid-template-areas: "phone" "text"; gap: 28px; text-align: center; }
+      .card { grid-template-columns: minmax(0, 1fr); grid-template-areas: "phone" "text"; gap: 28px; text-align: center; }
+      .trail { zoom: .72; max-width: none; margin-inline: auto; }
       .card .phone { width: min(220px, 60vw); margin-inline: auto; }
       .card p { margin-inline: auto; }
       .arrow { display: none; }
@@ -321,7 +324,7 @@
     nav.langs a { text-decoration: none; color: var(--muted); }
     nav.langs a:hover, nav.langs a[aria-current="true"] { color: var(--ink); }
     nav.langs a[aria-current="true"] { font-weight: 600; }
-    h1, h2, h3, summary { word-break: keep-all; line-break: strict; }  /* Japanese: break between phrases, not inside words */
+    h1, h2, h3, summary { word-break: keep-all; line-break: strict; overflow-wrap: anywhere; }  /* Japanese: break between phrases, not inside words */
     footer nav { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 20px; }
     footer nav a { text-decoration: none; }
     footer nav a:hover { color: var(--ink); }
@@ -418,7 +421,7 @@
             <article class="card"><div class="phone finish" id="finish-phone" style="--bezel: url(../assets/bezel-18-black.png)"><img src="../assets/finish-black.jpg" alt="ブラックの iPhone で、ブラックのゲーム機に表示された Clockwork Garden" width="414" height="900" loading="lazy"></div><div class="text"><h3>ゲーム機が iPhone と<wbr>同じ色に。</h3><p>お使いの iPhone の仕上げを選ぶと、画面のゲーム機が手の中の iPhone と同じ色になります。<span class="tag">サポーター</span></p><div class="anim picker" role="radiogroup" aria-label="iPhone 18 Pro の仕上げ"><button type="button" role="radio" aria-checked="true" data-finish="black" style="--c: #3C3C3C"><span></span>ブラック</button><button type="button" role="radio" aria-checked="false" data-finish="silver" style="--c: #F7F7F7"><span></span>シルバー</button><button type="button" role="radio" aria-checked="false" data-finish="glacier" style="--c: #E8F2FF"><span></span>グレイシャー</button><button type="button" role="radio" aria-checked="false" data-finish="burgundy" style="--c: #4D1821"><span></span>バーガンディ</button></div></div></article>
             <article class="card night"><div class="phone"><img src="../assets/light-off.jpg" alt="" width="414" height="900" loading="lazy"><img class="lit" src="../assets/light-on.jpg" alt="夜の Emberfall。操作ボタンのまわりにゲームの光が広がる" width="414" height="900" loading="lazy"></div><div class="text"><h3>画面の<wbr>光。</h3><p>暗い部屋で光る画面のように、ゲームの光が操作ボタンのまわりに広がります。<span class="tag">サポーター</span></p></div></article>
             <article class="card"><div class="phone"><img src="../assets/setup-console.jpg" data-dark="../assets/setup-console-dark.jpg" alt="ゲーム機の設定：名前、誕生日、言語" width="414" height="900" loading="lazy"></div><div class="text"><h3>あなたを<wbr>知っているゲーム機。</h3><p>名前、誕生日、言語は、本物のゲーム機と同じように一度設定するだけ。DS と 3DS のゲームが名前で呼びかけてくれます。</p><div class="anim anim-greet" aria-hidden="true"><div class="dialog"><span class="line l1">おかえりなさい、Alex。</span><span class="line l2">お誕生日おめでとう、Alex！</span><span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="more-arrow">▼</span></div></div></div></article>
-            <article class="card"><div class="phone"><img src="../assets/play-3ds-clockwork-qr.jpg" data-dark="../assets/play-3ds-clockwork-qr-dark.jpg" alt="下画面に QR コードが表示された Clockwork Garden" width="414" height="900" loading="lazy"><span class="lock" aria-hidden="true"><i></i><i></i><i></i><i></i></span><a class="chip" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">reddit.com/r/EmuraApp</a></div><div class="text"><h3>カメラで QR コードを<wbr>読み取り。</h3><p>QR コードを読み取る 3DS ゲームでは、iPhone のカメラを使います。このコードは私たちからのもの。読み取って、どこにつながるか確かめてみてください。</p></div></article>
+            <article class="card"><div class="phone"><img src="../assets/play-3ds-clockwork-qr.jpg" data-dark="../assets/play-3ds-clockwork-qr-dark.jpg" alt="下画面に QR コードが表示された Clockwork Garden" width="414" height="900" loading="lazy"><span class="lock" aria-hidden="true"><i></i><i></i><i></i><i></i></span><a class="chip" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">reddit.com/r/EmuraApp</a></div><div class="text"><h3>カメラで QR コードを<wbr>読み取り。</h3><p>QR コードを読み取る 3DS ゲームでは、iPhone のカメラを使います。このコードは私からのもの。読み取って、どこにつながるか確かめてみてください。</p></div></article>
             <article class="card"><div class="phone"><img src="../assets/your-month.jpg" data-dark="../assets/your-month-dark.jpg" alt="今月のまとめ：プレイ時間とプレイした日" width="414" height="900" loading="lazy"></div><div class="text"><h3>今月の<wbr>まと<wbr>め。</h3><p>毎月、遊んだゲームを振り返れます。まとめは iPhone の中で作られ、外に送られることはありません。</p><div class="anim anim-month" aria-hidden="true"><div class="days"><i style="--d:0"></i><i style="--d:1"></i><i style="--d:2"></i><i style="--d:3"></i><i style="--d:4"></i><i style="--d:5"></i><i style="--d:6"></i><i style="--d:7"></i><i style="--d:8"></i><i style="--d:9"></i><i class="on" style="--d:10"></i><i class="on" style="--d:11"></i><i class="on" style="--d:12; --a:.62"></i><i class="on" style="--d:13"></i><i class="on" style="--d:14; --a:.62"></i><i class="on" style="--d:15"></i><i style="--d:16"></i><i class="on" style="--d:17"></i><i class="on" style="--d:18; --a:.62"></i><i class="on" style="--d:19"></i><i class="on" style="--d:20; --a:.62"></i><i class="on" style="--d:21; --a:.36"></i><i class="on" style="--d:22; --a:.62"></i><i class="on" style="--d:23; --a:.62"></i><i class="on" style="--d:24"></i><i class="on" style="--d:25"></i><i class="on" style="--d:26"></i><i class="on" style="--d:27; --a:.62"></i><i class="on" style="--d:28; --a:.62"></i><i class="on" style="--d:29"></i></div><div class="frames"><span class="frame-count" id="frame-count">8,749,106</span><span>今月描画したフレーム数</span></div></div><p class="fine">30 日中 19 日プレイ。</p></div></article>
             <article class="card"><div class="phone"><img src="../assets/menu-ds-nightmarket.jpg" data-dark="../assets/menu-ds-nightmarket-dark.jpg" alt="Night Market の上に開いたゲームメニュー。早送りの速度は 1× から 4× まで" width="414" height="900" loading="lazy"></div><div class="text"><h3>あなたの iPhone を<wbr>知る早送り。</h3><p>Emura はそれぞれのゲームがお使いの iPhone でどれだけ速く動くかを測定し、実際に出せる速度だけを最大 4× まで表示します。音の高さは変わらず、iPhone が熱くなると、冷えるまで早送りが自動でオフになります。</p><div class="anim anim-ff" aria-hidden="true"><div class="ff-row"><div class="measure"><span class="spin"></span>このデバイスでのゲームの速さを測定中…</div><div class="speeds"><i class="knob"></i><span>1×</span><span>2×</span><span>3×</span><span>4×</span></div></div><div class="ff-bottom"><div class="saved"><b id="ff-saved">3時間42分</b>を今月短縮</div><div class="heat"><span class="therm"><i></i></span><span class="heat-note">デバイスが熱いあいだ、早送りはオフです。</span></div></div></div><p class="fine">2× は無料。サポーターは、お使いの iPhone で出せる場合、最大 4× まで。</p></div></article>
           </div>
@@ -513,7 +516,7 @@
   <footer>
     <div class="wrap">
       <div class="follow"><p>Emura をフォロー</p><ul><li><a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Reddit</a></li><li><a href="https://x.com/EmuraApp" target="_blank" rel="noopener noreferrer">X</a></li><li><a href="https://www.youtube.com/@EmuraApp" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="https://www.tiktok.com/@emuraapp" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><a href="https://www.instagram.com/emuraapp/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.threads.com/@emuraapp" target="_blank" rel="noopener noreferrer">Threads</a></li><li><a href="https://bsky.app/profile/emuraapp.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a></li></ul></div>
-      <nav class="langs" aria-label="言語"><span>言語</span><a href="../" hreflang="en" lang="en">English</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../it/" hreflang="it" lang="it">Italiano</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/" hreflang="ja" lang="ja" aria-current="true">日本語</a></nav>
+      <nav class="langs" aria-label="言語"><span>言語</span><a href="../" hreflang="en" lang="en">English</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../it/" hreflang="it" lang="it">Italiano</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
       <nav aria-label="フッター"><a href="faq.html">よくある質問</a><a href="support.html">サポート</a><a href="https://github.com/Nico8324/emura/issues/new/choose" target="_blank" rel="noopener noreferrer">問題を報告</a><a href="privacy.html">プライバシー</a><a href="mailto:emura.support@icloud.com">お問い合わせ</a></nav>
       <p>Emura にゲームは含まれていません。掲載しているゲームは架空のものです。</p>
       <p>Emura は任天堂と提携しておらず、任天堂の承認を受けたものでもありません。Game Boy、Game Boy Color、Game Boy Advance、Nintendo DS、Nintendo 3DS は任天堂の商標です。</p>

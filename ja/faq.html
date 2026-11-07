@@ -18,6 +18,8 @@
   <link rel="alternate" hreflang="es" href="https://emuraapp.com/es/faq.html">
   <link rel="alternate" hreflang="pt-BR" href="https://emuraapp.com/pt-BR/faq.html">
   <link rel="alternate" hreflang="ja" href="https://emuraapp.com/ja/faq.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://emuraapp.com/zh-Hans/faq.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://emuraapp.com/zh-Hant/faq.html">
   <link rel="alternate" hreflang="x-default" href="https://emuraapp.com/faq.html">
   <!-- /i18n -->
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -312,7 +314,7 @@
     nav.langs a { text-decoration: none; color: var(--muted); }
     nav.langs a:hover, nav.langs a[aria-current="true"] { color: var(--ink); }
     nav.langs a[aria-current="true"] { font-weight: 600; }
-    h1, h2, h3, summary { word-break: keep-all; line-break: strict; }  /* Japanese: break between phrases, not inside words */
+    h1, h2, h3, summary { word-break: keep-all; line-break: strict; overflow-wrap: anywhere; }  /* Japanese: break between phrases, not inside words */
     footer nav { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 20px; }
     footer nav a { text-decoration: none; }
     footer nav a:hover { color: var(--ink); }
@@ -470,7 +472,7 @@
     </details>
     <details>
       <summary>モーション操作は<wbr>使えますか？</summary>
-      <p>はい、3DS のゲームで使えます。iPhone や iPad を傾けると、本体のモーションセンサーが動きを伝えます。モーションセンサーや光センサーを搭載したゲームボーイ・ゲームボーイアドバンスのカートリッジにも、近日対応予定です。</p>
+      <p>はい。3DS のゲームでは、iPhone や iPad を傾けると、本体のモーションセンサーが動きを伝えます。傾きセンサーや回転センサーを搭載したゲームボーイ・ゲームボーイアドバンスのカートリッジでも同じセンサーを使い、太陽センサーは画面の明るさに連動します。おかしいと感じたら、教えてください。</p>
     </details>
     <details>
       <summary>巻き戻しは<wbr>できますか？</summary>
@@ -514,7 +516,7 @@
     </details>
     <details>
       <summary>うまく動かないゲームを<wbr>報告するに<wbr>は？</summary>
-      <p>問題が起きた直後に、ゲームメニューを開いて吹き出しのアイコン（問題を報告）をタップします。Emura が直前のプレイ、ゲームの動作のなめらかさ、画面をまとめるので、私たちも問題を自分の目で確認できます。AirDrop で共有するか、「メール」で <b>emura.support@icloud.com</b> に送ってください。</p>
+      <p>問題が起きた直後に、ゲームメニューを開いて吹き出しのアイコン（問題を報告）をタップします。Emura が直前のプレイ、ゲームの動作のなめらかさ、画面をまとめるので、私も問題を自分の目で確認できます。AirDrop で共有するか、「メール」で <b>emura.support@icloud.com</b> に送ってください。</p>
       <p><a href="https://github.com/Nico8324/emura/issues/new/choose" target="_blank" rel="noopener noreferrer">GitHub で報告</a>することも、<a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">r/EmuraApp</a> に Bug フレアを付けて投稿することもできます。ゲームファイルは絶対に添付しないでください。</p>
     </details>
     <details>
@@ -569,7 +571,7 @@
   <footer>
     <div class="wrap">
       <div class="follow"><p>Emura をフォロー</p><ul><li><a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Reddit</a></li><li><a href="https://x.com/EmuraApp" target="_blank" rel="noopener noreferrer">X</a></li><li><a href="https://www.youtube.com/@EmuraApp" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="https://www.tiktok.com/@emuraapp" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><a href="https://www.instagram.com/emuraapp/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.threads.com/@emuraapp" target="_blank" rel="noopener noreferrer">Threads</a></li><li><a href="https://bsky.app/profile/emuraapp.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a></li></ul></div>
-      <nav class="langs" aria-label="言語"><span>言語</span><a href="../faq.html" hreflang="en" lang="en">English</a><a href="../fr/faq.html" hreflang="fr" lang="fr">Français</a><a href="../de/faq.html" hreflang="de" lang="de">Deutsch</a><a href="../it/faq.html" hreflang="it" lang="it">Italiano</a><a href="../es/faq.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/faq.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/faq.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></nav>
+      <nav class="langs" aria-label="言語"><span>言語</span><a href="../faq.html" hreflang="en" lang="en">English</a><a href="../fr/faq.html" hreflang="fr" lang="fr">Français</a><a href="../de/faq.html" hreflang="de" lang="de">Deutsch</a><a href="../it/faq.html" hreflang="it" lang="it">Italiano</a><a href="../es/faq.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/faq.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/faq.html" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="../zh-Hans/faq.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-Hant/faq.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
       <nav aria-label="フッター"><a href="faq.html">よくある質問</a><a href="support.html">サポート</a><a href="https://github.com/Nico8324/emura/issues/new/choose" target="_blank" rel="noopener noreferrer">問題を報告</a><a href="privacy.html">プライバシー</a><a href="mailto:emura.support@icloud.com">お問い合わせ</a></nav>
       <p>Emura にゲームは含まれていません。掲載しているゲームは架空のものです。</p>
       <p>Emura は任天堂と提携しておらず、任天堂の承認を受けたものでもありません。Game Boy、Game Boy Color、Game Boy Advance、Nintendo DS、Nintendo 3DS は任天堂の商標です。</p>

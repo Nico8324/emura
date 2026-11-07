@@ -18,6 +18,8 @@
   <link rel="alternate" hreflang="es" href="https://emuraapp.com/es/privacy.html">
   <link rel="alternate" hreflang="pt-BR" href="https://emuraapp.com/pt-BR/privacy.html">
   <link rel="alternate" hreflang="ja" href="https://emuraapp.com/ja/privacy.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://emuraapp.com/zh-Hans/privacy.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://emuraapp.com/zh-Hant/privacy.html">
   <link rel="alternate" hreflang="x-default" href="https://emuraapp.com/privacy.html">
   <!-- /i18n -->
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -312,7 +314,7 @@
     nav.langs a { text-decoration: none; color: var(--muted); }
     nav.langs a:hover, nav.langs a[aria-current="true"] { color: var(--ink); }
     nav.langs a[aria-current="true"] { font-weight: 600; }
-    h1, h2, h3, summary { word-break: keep-all; line-break: strict; }  /* Japanese: break between phrases, not inside words */
+    h1, h2, h3, summary { word-break: keep-all; line-break: strict; overflow-wrap: anywhere; }  /* Japanese: break between phrases, not inside words */
     footer nav { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 20px; }
     footer nav a { text-decoration: none; }
     footer nav a:hover { color: var(--ink); }
@@ -367,7 +369,7 @@
       <div class="wrap narrow copy">
         <p class="eyebrow">プライバシー</p>
         <h1>プライバシーポリシー</h1>
-        <p class="lead">2026年10月24日更新</p>
+        <p class="lead">2026年11月7日更新</p>
         <div class="actions"><a class="btn primary" href="mailto:emura.support@icloud.com">メールを送る</a><a class="btn" href="support.html">サポート</a></div>
       </div>
     </section>
@@ -375,12 +377,12 @@
       <div class="wrap narrow">
   <section class="box">
     <h2>自動的に<wbr>収集されるも<wbr>の<wbr>は<wbr>ありません</h2>
-    <p>Emura には、アカウント、アクセス解析、広告、トラッキングはありません。Emura が自ら私たちに何かを送信することはありません。私たちに届くのは、あなたが送ることを選んだ問題の報告やメールだけです。ゲーム、セーブデータ、ステートセーブ、設定、プレイ時間はお使いのデバイスに保存され、Emura をサポートしている場合は、あなた自身の iCloud アカウントにも保存されます。</p>
+    <p>Emura には、アカウント、アクセス解析、広告、トラッキングはありません。Emura が自ら私に何かを送信することはありません。私に届くのは、あなたが送ることを選んだ問題の報告やメールだけです。ゲーム、セーブデータ、ステートセーブ、設定、プレイ時間はお使いのデバイスに保存され、Emura をサポートしている場合は、あなた自身の iCloud アカウントにも保存されます。</p>
   </section>
 
   <section class="box">
     <h2>iCloud</h2>
-    <p>Emura をサポートしている場合、セーブデータ、ステートセーブ、プロフィール、ゲーム機の設定（持ち主、キャラクター、コイン）があなた自身の iCloud アカウントを通じて同期され、ほかのデバイスでも利用できます。これらはあなたの Apple Account 専用の iCloud ストレージに保存され、私たちが見ることはできません。Emura がゲーム自体をアップロードすることはありません。（デバイスの iCloud バックアップがオンの場合、ほかのアプリと同様に、ゲームを含む Emura のファイルもバックアップに含まれます。）</p>
+    <p>Emura をサポートしている場合、セーブデータ、ステートセーブ、プロフィール、ゲーム機の設定（持ち主、キャラクター、コイン）があなた自身の iCloud アカウントを通じて同期され、ほかのデバイスでも利用できます。これらはあなたの Apple Account 専用の iCloud ストレージに保存され、私が見ることはできません。Emura がゲーム自体をアップロードすることはありません。（デバイスの iCloud バックアップがオンの場合、ほかのアプリと同様に、ゲームを含む Emura のファイルもバックアップに含まれます。）</p>
     <p>同期は、Emura を開いたとき、Emura を離れたとき、ゲームが終了したときに行われます。同期によってセーブデータが置き換えられたり削除されたりした場合、Emura は以前のコピーをデバイスに 30 日間保管します。iCloud からサインアウトしても、すべてのセーブデータはデバイスに残ります。iCloud ストレージ内の Emura のデータは、デバイスの iCloud 設定から削除できます。</p>
     <p>サポーターかどうかにかかわらず、Emura はすべてのプレイヤーのゲーム機の識別情報（一度だけ作られ、3DS ゲームが使うランダムな番号）を iCloud キーチェーンに保存します。再インストールしても新しいデバイスでも、同じゲーム機を使えるようにするためです。この情報があなたの Apple Account の外に出ることはありません。</p>
   </section>
@@ -391,7 +393,7 @@
     <ul>
       <li><b>パッケージ、タイトル画面、スクリーンショット</b>は <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> から取得します。Emura はゲームの名前と地域を使って要求します。</li>
       <li><b>DS と 3DS ゲームの説明文</b>は <a href="https://www.gametdb.com">GameTDB</a> から取得します。Emura はお使いの言語のゲームリストをダウンロードし、あなたのゲームの説明文だけを保持します。あなたがどのゲームを持っているかが GameTDB に伝わることはありません。</li>
-      <li><b>SteamGridDB</b>：「設定 › アートワーク」でご自身の SteamGridDB キーを追加した場合のみ、Emura はゲームの名前とあなたのキーを使って背景とロゴを要求します。キーは iCloud キーチェーンに保存され、SteamGridDB にのみ送信されます。SteamGridDB は、あなたが調べたゲームをキーと結び付けることができます。これには <a href="https://www.steamgriddb.com/privacy">SteamGridDB のプライバシーポリシー</a>が適用されます。</li>
+      <li><b>SteamGridDB</b>：「設定 › アートワーク」でご自身の SteamGridDB キーを追加した場合のみ、Emura はゲームの名前とあなたのキーを使ってパッケージ、ポスター、背景、ロゴを要求します。キーは iCloud キーチェーンに保存され、SteamGridDB にのみ送信されます。SteamGridDB は、あなたが調べたゲームをキーと結び付けることができます。これには <a href="https://www.steamgriddb.com/privacy">SteamGridDB のプライバシーポリシー</a>が適用されます。</li>
     </ul>
     <p>ほかの Web サイトにアクセスするときと同様に、Emura が何かを要求すると、これらのサービスにはデバイスのインターネットアドレスが見えます。そのほかのゲーム情報（開発元、発売年、プレイ人数）はアプリ内に含まれており、それを調べても何も送信されません。</p>
   </section>
@@ -401,7 +403,7 @@
     <p>Emura は、ゲームが必要とするときにだけアクセス許可を求め、それをデバイス上でのみ使用します。</p>
     <ul>
       <li><b>モーションとフィットネス：</b>歩数。一部の 3DS ゲームで使うコインに変換されます。</li>
-      <li><b>カメラ：</b>ゲームがゲーム機のカメラを使っているあいだ（写真を撮るときなど）。カメラに映ったものは保存されません。ただし、ゲーム自体が撮影した写真は例外で、ゲームのセーブデータと一緒に保存され（Emura をサポートしている場合はセーブデータと一緒に同期され）、写真ライブラリに追加されます。私たちに送信されることはありません。</li>
+      <li><b>カメラ：</b>ゲームがゲーム機のカメラを使っているあいだ（写真を撮るときなど）。カメラに映ったものは保存されません。ただし、ゲーム自体が撮影した写真は例外で、ゲームのセーブデータと一緒に保存され（Emura をサポートしている場合はセーブデータと一緒に同期され）、写真ライブラリに追加されます。私に送信されることはありません。</li>
       <li><b>マイク：</b>ゲームが要求しているあいだのみ。音声が録音・送信されることはありません。</li>
       <li><b>写真（追加のみ）：</b>スクリーンショットとゲームが撮影した写真をライブラリに保存するため。Emura があなたの写真を見ることはできません。</li>
       <li><b>通知：</b>デバイス上で作成されるリマインダー（無料トライアルが終了する前のお知らせなど）。</li>
@@ -411,7 +413,7 @@
   <div class="grid">
     <section class="box">
       <h2>購入</h2>
-      <p>サブスクリプションは App Store を通じて Apple が処理します。私たちが支払い情報を受け取ることはありません。これには Apple のプライバシーポリシーが適用されます。</p>
+      <p>サブスクリプションは App Store を通じて Apple が処理します。私が支払い情報を受け取ることはありません。これには Apple のプライバシーポリシーが適用されます。</p>
     </section>
     <section class="box">
       <h2>お子様</h2>
@@ -427,12 +429,12 @@
 
   <section class="box">
     <h2>お問い合わせに<wbr>ついて</h2>
-    <p>私たちへのメールは、返信のためにのみ保管し、最後のやり取りから遅くとも 12 か月後に削除します。GitHub への報告と r/EmuraApp への投稿は公開され、<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシーステートメント</a>と<a href="https://www.reddit.com/policies/privacy-policy">Reddit のプライバシーポリシー</a>が適用されます。個人的な情報は書き込まないでください。</p>
+    <p>私へのメールは、返信のためにのみ保管し、最後のやり取りから遅くとも 12 か月後に削除します。GitHub への報告と r/EmuraApp への投稿は公開され、<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシーステートメント</a>と<a href="https://www.reddit.com/policies/privacy-policy">Reddit のプライバシーポリシー</a>が適用されます。個人的な情報は書き込まないでください。</p>
   </section>
 
   <section class="box">
     <h2>Apple から</h2>
-    <p>デバイスの設定（App デベロッパと共有）で許可している場合、Apple から Emura のクラッシュレポートとパフォーマンスレポートが私たちに届きます。これらは技術的な情報で、あなたの名前は含まれません。これには Apple のプライバシーポリシーが適用されます。</p>
+    <p>デバイスの設定（App デベロッパと共有）で許可している場合、Apple から Emura のクラッシュレポートとパフォーマンスレポートが私に届きます。これらは技術的な情報で、あなたの名前は含まれません。これには Apple のプライバシーポリシーが適用されます。</p>
   </section>
 
   <section class="box">
@@ -444,16 +446,16 @@
     <h2>運営者と、データを<wbr>利用する理由</h2>
     <p>Emura は、フランスの個人事業主 Nicolas Vanardois が開発しており、ここに記載したデータの管理者です。連絡先：emura.support@icloud.com</p>
     <ul>
-      <li><b>メールと問題の報告：</b>あなたに返信し、送られた問題を修正するため。私たちとあなたの正当な利益に基づきます（GDPR 第 6 条第 1 項 (f)）。</li>
+      <li><b>メールと問題の報告：</b>あなたに返信し、送られた問題を修正するため。私とあなたの正当な利益に基づきます（GDPR 第 6 条第 1 項 (f)）。</li>
       <li><b>サポーターの iCloud 同期：</b>選んだサブスクリプションを提供するため（第 6 条第 1 項 (b)）。あなた自身の iCloud アカウント内で行われます。</li>
       <li><b>Web サイトのログ：</b>GitHub によるもので、サイトのセキュリティのため（第 6 条第 1 項 (f)）。</li>
     </ul>
-    <p>私たちのメールは Apple の iCloud メールを、Web サイトは GitHub を使っています。どちらも EU-U.S. データプライバシーフレームワークの認証を受けた米国企業で、米国で保管するデータはこの枠組みの対象です。</p>
+    <p>私のメールは Apple の iCloud メールを、Web サイトは GitHub を使っています。どちらも EU-U.S. データプライバシーフレームワークの認証を受けた米国企業で、米国で保管するデータはこの枠組みの対象です。</p>
   </section>
 
   <section class="box">
     <h2>あなたの権利</h2>
-    <p>私たちが保有するあなたに関する情報（メール、報告）について、開示、訂正、削除、利用の制限、異議、コピーの受け取りを求めることができます。emura.support@icloud.com までご連絡ください。1 か月以内に回答します。対応に問題があると思われる場合は、フランスのデータ保護機関 CNIL（<a href="https://www.cnil.fr/fr/plaintes">cnil.fr</a>）、またはお住まいの国の機関に苦情を申し立てることができます。ブラジルにお住まいの場合、LGPD でも同じ権利があります。15 日以内に回答します。ANPD（<a href="https://www.gov.br/anpd">gov.br/anpd</a>）に申し立てることもできます。</p>
+    <p>私が保有するあなたに関する情報（メール、報告）について、開示、訂正、削除、利用の制限、異議、コピーの受け取りを求めることができます。emura.support@icloud.com までご連絡ください。1 か月以内に回答します。対応に問題があると思われる場合は、フランスのデータ保護機関 CNIL（<a href="https://www.cnil.fr/fr/plaintes">cnil.fr</a>）、またはお住まいの国の機関に苦情を申し立てることができます。ブラジルにお住まいの場合、LGPD でも同じ権利があります。15 日以内に回答します。ANPD（<a href="https://www.gov.br/anpd">gov.br/anpd</a>）に申し立てることもできます。</p>
   </section>
 
   <section class="box">
@@ -475,7 +477,7 @@
   <footer>
     <div class="wrap">
       <div class="follow"><p>Emura をフォロー</p><ul><li><a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Reddit</a></li><li><a href="https://x.com/EmuraApp" target="_blank" rel="noopener noreferrer">X</a></li><li><a href="https://www.youtube.com/@EmuraApp" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="https://www.tiktok.com/@emuraapp" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><a href="https://www.instagram.com/emuraapp/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.threads.com/@emuraapp" target="_blank" rel="noopener noreferrer">Threads</a></li><li><a href="https://bsky.app/profile/emuraapp.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a></li></ul></div>
-      <nav class="langs" aria-label="言語"><span>言語</span><a href="../privacy.html" hreflang="en" lang="en">English</a><a href="../fr/privacy.html" hreflang="fr" lang="fr">Français</a><a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a><a href="../it/privacy.html" hreflang="it" lang="it">Italiano</a><a href="../es/privacy.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/privacy.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/privacy.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></nav>
+      <nav class="langs" aria-label="言語"><span>言語</span><a href="../privacy.html" hreflang="en" lang="en">English</a><a href="../fr/privacy.html" hreflang="fr" lang="fr">Français</a><a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a><a href="../it/privacy.html" hreflang="it" lang="it">Italiano</a><a href="../es/privacy.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/privacy.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/privacy.html" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="../zh-Hans/privacy.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-Hant/privacy.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
       <nav aria-label="フッター"><a href="faq.html">よくある質問</a><a href="support.html">サポート</a><a href="https://github.com/Nico8324/emura/issues/new/choose" target="_blank" rel="noopener noreferrer">問題を報告</a><a href="privacy.html">プライバシー</a><a href="mailto:emura.support@icloud.com">お問い合わせ</a></nav>
       <p>Emura にゲームは含まれていません。掲載しているゲームは架空のものです。</p>
       <p>Emura は任天堂と提携しておらず、任天堂の承認を受けたものでもありません。Game Boy、Game Boy Color、Game Boy Advance、Nintendo DS、Nintendo 3DS は任天堂の商標です。</p>

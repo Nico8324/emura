@@ -18,6 +18,8 @@
   <link rel="alternate" hreflang="es" href="https://emuraapp.com/es/support.html">
   <link rel="alternate" hreflang="pt-BR" href="https://emuraapp.com/pt-BR/support.html">
   <link rel="alternate" hreflang="ja" href="https://emuraapp.com/ja/support.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://emuraapp.com/zh-Hans/support.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://emuraapp.com/zh-Hant/support.html">
   <link rel="alternate" hreflang="x-default" href="https://emuraapp.com/support.html">
   <!-- /i18n -->
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -339,7 +341,7 @@
     .box .tag { margin: 0 0 10px; }
     .box.contact { display: flex; align-items: center; gap: 20px; }
     .box.contact img { width: 72px; height: 72px; border-radius: 16px; }
-    .box .address { color: var(--ink); font-weight: 600; font-size: 19px; }
+    .box .address { color: var(--ink); font-weight: 600; font-size: clamp(14px, 4.2vw, 19px); overflow-wrap: anywhere; }
     .box details:last-child { border-bottom: 0; }
     .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
     .grid .box { margin-bottom: 0; }
@@ -353,7 +355,7 @@
     <div class="wrap">
       <a class="brand" href="./"><img src="../assets/emblem.png" alt="" width="26" height="29">Emura</a>
       <div class="top-actions">
-        <a class="btn primary small" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Síguenos</a>
+        <a class="btn primary small" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Sigue a Emura</a>
         <button class="theme" id="theme" type="button" aria-label="Cambiar entre claro y oscuro">
           <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
           <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
@@ -365,7 +367,7 @@
     <section class="page-hero">
       <div class="wrap narrow copy">
         <p class="eyebrow">Ayuda</p>
-        <h1>¿Cómo podemos ayudarte?</h1>
+        <h1>¿Cómo puedo ayudarte?</h1>
         <p class="lead">Los juegos de Game Boy, Game Boy Color, Game Boy Advance, DS y 3DS que tienes, como en casa en tu iPhone.</p>
         <div class="actions"><a class="btn primary" href="mailto:emura.support@icloud.com">Escribir a soporte</a><a class="btn" href="https://github.com/Nico8324/emura/issues/new/choose" target="_blank" rel="noopener noreferrer">Informar de un problema</a><a class="btn" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">r/EmuraApp</a><a class="btn" href="faq.html">Preguntas frecuentes</a></div>
       </div>
@@ -375,8 +377,8 @@
   <section class="box contact">
     <img src="../assets/app-icon.png" alt="">
     <div>
-      <h2>Escríbenos</h2>
-      <p>¿Tienes preguntas, un juego que no funciona bien o una idea? Dinos qué juego, qué iPhone o iPad y qué viste.</p>
+      <h2>Escríbeme</h2>
+      <p>¿Tienes preguntas, un juego que no funciona bien o una idea? Dime qué juego, qué iPhone o iPad y qué viste.</p>
       <p class="address">emura.support@icloud.com</p>
     </div>
   </section>
@@ -391,7 +393,7 @@
     <section class="box">
       <span class="tag">Comunidad</span>
       <h2>Pregunta y propón</h2>
-      <p>Preguntas respondidas por jugadores y por nosotros, e ideas que otros pueden votar.</p>
+      <p>Preguntas respondidas por jugadores y por mí, e ideas que otros pueden votar.</p>
       <p><a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Pregunta en r/EmuraApp →</a></p>
     </section>
   </div>
@@ -418,12 +420,12 @@
 
   <section class="box">
     <h2>Apoyar Emura</h2>
-    <p>Todos los sistemas son gratis. Quienes apoyan Emura reciben estados guardados, un avance rápido más rápido, los colores de su iPhone en la consola y Luz de la pantalla. Las suscripciones se gestionan en Ajustes del iPhone › tu nombre › Suscripciones.</p>
+    <p>Todos los sistemas son gratis. Quienes apoyan Emura reciben la función Reanudar, estados guardados, sincronización con iCloud, hasta 8 perfiles, un avance rápido más rápido, los colores de su iPhone en la consola y Luz de la pantalla. Las suscripciones se gestionan en Ajustes del iPhone › tu nombre › Suscripciones.</p>
   </section>
 
   <section class="box">
     <h2>Privacidad</h2>
-    <p>Emura no recopila nada sobre ti por sí sola: un informe de problema solo nos llega cuando tú lo envías. Lee la <a href="privacy.html">política de privacidad</a>.</p>
+    <p>Emura no recopila nada sobre ti por sí sola: un informe de problema solo me llega cuando tú lo envías. Lee la <a href="privacy.html">política de privacidad</a>.</p>
   </section>
 
   <p class="note">Nunca compartas archivos de juegos, ni enlaces a ellos, en correos, informes o conversaciones.</p>
@@ -434,7 +436,7 @@
   <footer>
     <div class="wrap">
       <div class="follow"><p>Sigue a Emura</p><ul><li><a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Reddit</a></li><li><a href="https://x.com/EmuraApp" target="_blank" rel="noopener noreferrer">X</a></li><li><a href="https://www.youtube.com/@EmuraApp" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="https://www.tiktok.com/@emuraapp" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><a href="https://www.instagram.com/emuraapp/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.threads.com/@emuraapp" target="_blank" rel="noopener noreferrer">Threads</a></li><li><a href="https://bsky.app/profile/emuraapp.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a></li></ul></div>
-      <nav class="langs" aria-label="Idioma"><span>Idioma</span><a href="../support.html" hreflang="en" lang="en">English</a><a href="../fr/support.html" hreflang="fr" lang="fr">Français</a><a href="../de/support.html" hreflang="de" lang="de">Deutsch</a><a href="../it/support.html" hreflang="it" lang="it">Italiano</a><a href="../es/support.html" hreflang="es" lang="es" aria-current="true">Español</a><a href="../pt-BR/support.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/support.html" hreflang="ja" lang="ja">日本語</a></nav>
+      <nav class="langs" aria-label="Idioma"><span>Idioma</span><a href="../support.html" hreflang="en" lang="en">English</a><a href="../fr/support.html" hreflang="fr" lang="fr">Français</a><a href="../de/support.html" hreflang="de" lang="de">Deutsch</a><a href="../it/support.html" hreflang="it" lang="it">Italiano</a><a href="../es/support.html" hreflang="es" lang="es" aria-current="true">Español</a><a href="../pt-BR/support.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/support.html" hreflang="ja" lang="ja">日本語</a><a href="../zh-Hans/support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-Hant/support.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
       <nav aria-label="Pie de página"><a href="faq.html">Preguntas frecuentes</a><a href="support.html">Ayuda</a><a href="https://github.com/Nico8324/emura/issues/new/choose" target="_blank" rel="noopener noreferrer">Informar de un problema</a><a href="privacy.html">Privacidad</a><a href="mailto:emura.support@icloud.com">Contacto</a></nav>
       <p>Emura no incluye juegos. Los juegos que se muestran son ficticios.</p>
       <p>Emura no está afiliada a Nintendo ni cuenta con su respaldo. Game Boy, Game Boy Color, Game Boy Advance, Nintendo DS y Nintendo 3DS son marcas comerciales de Nintendo.</p>

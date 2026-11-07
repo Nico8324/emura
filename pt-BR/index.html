@@ -8,7 +8,7 @@
   <meta name="description" content="Seus jogos de consoles portáteis, no iPhone. Todo sistema é grátis. Sem anúncios. O Emura chega em breve à App Store.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Emura: seus jogos de consoles portáteis, no iPhone">
-  <meta property="og:description" content="Todo sistema é grátis. Sem anúncios. Seus jogos portáteis no iPhone e no iPad. Beta pública em breve.">
+  <meta property="og:description" content="Todo sistema é grátis. Sem anúncios. Seus jogos portáteis no iPhone e no iPad. Participe da beta pública.">
   <meta property="og:url" content="https://emuraapp.com/pt-BR/">
   <meta property="og:image" content="https://emuraapp.com/assets/social.png">
   <meta property="og:image:width" content="1200">
@@ -23,6 +23,8 @@
   <link rel="alternate" hreflang="es" href="https://emuraapp.com/es/">
   <link rel="alternate" hreflang="pt-BR" href="https://emuraapp.com/pt-BR/">
   <link rel="alternate" hreflang="ja" href="https://emuraapp.com/ja/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://emuraapp.com/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://emuraapp.com/zh-Hant/">
   <link rel="alternate" hreflang="x-default" href="https://emuraapp.com/">
   <!-- /i18n -->
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -269,7 +271,8 @@
     .arrow.prev { left: 14px; } .arrow.next { right: 14px; }
     .arrow:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     @media (max-width: 760px) {
-      .card { grid-template-columns: 1fr; grid-template-areas: "phone" "text"; gap: 28px; text-align: center; }
+      .card { grid-template-columns: minmax(0, 1fr); grid-template-areas: "phone" "text"; gap: 28px; text-align: center; }
+      .trail { zoom: .72; max-width: none; margin-inline: auto; }
       .card .phone { width: min(220px, 60vw); margin-inline: auto; }
       .card p { margin-inline: auto; }
       .arrow { display: none; }
@@ -338,7 +341,7 @@
     <div class="wrap">
       <a class="brand" href="#top"><img src="../assets/emblem.png" alt="" width="26" height="29">Emura</a>
       <div class="top-actions">
-        <a class="btn primary small" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Siga-nos</a>
+        <a class="btn primary small" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Siga o Emura</a>
         <button class="theme" id="theme" type="button" aria-label="Alternar entre claro e escuro">
           <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
           <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
@@ -375,7 +378,7 @@
         <div class="copy">
           <p class="eyebrow">Fluido</p>
           <h2>Fluido, com folga.</h2>
-          <p><strong>Toda cena de 3DS que testamos passou da velocidade normal no iPhone Air.</strong></p>
+          <p><strong>Toda cena de 3DS que testei passou da velocidade normal no iPhone Air.</strong></p>
           <p>Você joga na velocidade normal de cada jogo. A folga mantém fluidas as cenas mais pesadas e deixa o avanço rápido rápido de verdade.</p>
           <p class="note">Testado no iPhone Air. A velocidade depende do jogo, do seu iPhone ou iPad e de quão quente ele está.</p>
         </div>
@@ -417,7 +420,7 @@
             <article class="card"><div class="phone finish" id="finish-phone" style="--bezel: url(../assets/bezel-18-black.png)"><img src="../assets/finish-black.jpg" alt="Clockwork Garden em um console com acabamento Preto, em um iPhone Preto" width="414" height="900" loading="lazy"></div><div class="text"><h3>O console ganha a cor do seu iPhone.</h3><p>Escolha o acabamento do seu iPhone e o console na tela combina com o que está na sua mão. <span class="tag">Para quem apoia</span></p><div class="anim picker" role="radiogroup" aria-label="Acabamento do iPhone 18 Pro"><button type="button" role="radio" aria-checked="true" data-finish="black" style="--c: #3C3C3C"><span></span>Preto</button><button type="button" role="radio" aria-checked="false" data-finish="silver" style="--c: #F7F7F7"><span></span>Prateado</button><button type="button" role="radio" aria-checked="false" data-finish="glacier" style="--c: #E8F2FF"><span></span>Glaciar</button><button type="button" role="radio" aria-checked="false" data-finish="burgundy" style="--c: #4D1821"><span></span>Bordô</button></div></div></article>
             <article class="card night"><div class="phone"><img src="../assets/light-off.jpg" alt="" width="414" height="900" loading="lazy"><img class="lit" src="../assets/light-on.jpg" alt="Emberfall à noite, com a luz do jogo brilhando em volta dos controles" width="414" height="900" loading="lazy"></div><div class="text"><h3>Luz de Tela.</h3><p>A luz do jogo brilha em volta dos controles, como uma tela acesa num quarto escuro. <span class="tag">Para quem apoia</span></p></div></article>
             <article class="card"><div class="phone"><img src="../assets/setup-console.jpg" data-dark="../assets/setup-console-dark.jpg" alt="Ajustes do console: nome, aniversário e idioma" width="414" height="900" loading="lazy"></div><div class="text"><h3>Um console que conhece você.</h3><p>Seu nome, seu aniversário e seu idioma, definidos uma vez só, como no console de verdade. Os jogos de DS e 3DS chamam você pelo nome.</p><div class="anim anim-greet" aria-hidden="true"><div class="dialog"><span class="line l1">Bem-vindo de volta, Alex!</span><span class="line l2">Feliz aniversário, Alex!</span><span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="more-arrow">▼</span></div></div></div></article>
-            <article class="card"><div class="phone"><img src="../assets/play-3ds-clockwork-qr.jpg" data-dark="../assets/play-3ds-clockwork-qr-dark.jpg" alt="Clockwork Garden com um código QR na tela de baixo" width="414" height="900" loading="lazy"><span class="lock" aria-hidden="true"><i></i><i></i><i></i><i></i></span><a class="chip" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">reddit.com/r/EmuraApp</a></div><div class="text"><h3>Escaneie códigos QR com a câmera.</h3><p>Os jogos de 3DS que escaneiam códigos QR usam a câmera do seu iPhone. Este é o nosso: escaneie e descubra aonde ele leva.</p></div></article>
+            <article class="card"><div class="phone"><img src="../assets/play-3ds-clockwork-qr.jpg" data-dark="../assets/play-3ds-clockwork-qr-dark.jpg" alt="Clockwork Garden com um código QR na tela de baixo" width="414" height="900" loading="lazy"><span class="lock" aria-hidden="true"><i></i><i></i><i></i><i></i></span><a class="chip" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">reddit.com/r/EmuraApp</a></div><div class="text"><h3>Escaneie códigos QR com a câmera.</h3><p>Os jogos de 3DS que escaneiam códigos QR usam a câmera do seu iPhone. Este é o meu: escaneie e descubra aonde ele leva.</p></div></article>
             <article class="card"><div class="phone"><img src="../assets/your-month.jpg" data-dark="../assets/your-month-dark.jpg" alt="Seu mês: horas jogadas e os dias em que você jogou" width="414" height="900" loading="lazy"></div><div class="text"><h3>Seu mês.</h3><p>Todo mês, um resumo do que você jogou, feito no seu iPhone. Nada sai dele.</p><div class="anim anim-month" aria-hidden="true"><div class="days"><i style="--d:0"></i><i style="--d:1"></i><i style="--d:2"></i><i style="--d:3"></i><i style="--d:4"></i><i style="--d:5"></i><i style="--d:6"></i><i style="--d:7"></i><i style="--d:8"></i><i style="--d:9"></i><i class="on" style="--d:10"></i><i class="on" style="--d:11"></i><i class="on" style="--d:12; --a:.62"></i><i class="on" style="--d:13"></i><i class="on" style="--d:14; --a:.62"></i><i class="on" style="--d:15"></i><i style="--d:16"></i><i class="on" style="--d:17"></i><i class="on" style="--d:18; --a:.62"></i><i class="on" style="--d:19"></i><i class="on" style="--d:20; --a:.62"></i><i class="on" style="--d:21; --a:.36"></i><i class="on" style="--d:22; --a:.62"></i><i class="on" style="--d:23; --a:.62"></i><i class="on" style="--d:24"></i><i class="on" style="--d:25"></i><i class="on" style="--d:26"></i><i class="on" style="--d:27; --a:.62"></i><i class="on" style="--d:28; --a:.62"></i><i class="on" style="--d:29"></i></div><div class="frames"><span class="frame-count" id="frame-count">8,749,106</span><span>quadros desenhados este mês</span></div></div><p class="fine">19 dias jogados de 30.</p></div></article>
             <article class="card"><div class="phone"><img src="../assets/menu-ds-nightmarket.jpg" data-dark="../assets/menu-ds-nightmarket-dark.jpg" alt="O menu do jogo sobre Night Market, com velocidades de avanço rápido de 1× a 4×" width="414" height="900" loading="lazy"></div><div class="text"><h3>Um avanço rápido que conhece o seu iPhone.</h3><p>O Emura mede a velocidade de cada jogo no seu iPhone e só oferece as velocidades que ele alcança de verdade, até 4×. O som mantém o tom e, se o seu iPhone esquentar, o avanço rápido se desliga sozinho até ele esfriar.</p><div class="anim anim-ff" aria-hidden="true"><div class="ff-row"><div class="measure"><span class="spin"></span>Medindo a velocidade deste jogo aqui…</div><div class="speeds"><i class="knob"></i><span>1×</span><span>2×</span><span>3×</span><span>4×</span></div></div><div class="ff-bottom"><div class="saved"><b id="ff-saved">3 h 42 min</b> poupadas este mês</div><div class="heat"><span class="therm"><i></i></span><span class="heat-note">O avanço rápido fica desligado enquanto seu aparelho está quente.</span></div></div></div><p class="fine">2× é grátis. Até 4× para quem apoia o Emura, se o seu iPhone alcançar.</p></div></article>
           </div>
@@ -512,7 +515,7 @@
   <footer>
     <div class="wrap">
       <div class="follow"><p>Siga o Emura</p><ul><li><a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Reddit</a></li><li><a href="https://x.com/EmuraApp" target="_blank" rel="noopener noreferrer">X</a></li><li><a href="https://www.youtube.com/@EmuraApp" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="https://www.tiktok.com/@emuraapp" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><a href="https://www.instagram.com/emuraapp/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.threads.com/@emuraapp" target="_blank" rel="noopener noreferrer">Threads</a></li><li><a href="https://bsky.app/profile/emuraapp.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a></li></ul></div>
-      <nav class="langs" aria-label="Idioma"><span>Idioma</span><a href="../" hreflang="en" lang="en">English</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../it/" hreflang="it" lang="it">Italiano</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" aria-current="true">Português</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a></nav>
+      <nav class="langs" aria-label="Idioma"><span>Idioma</span><a href="../" hreflang="en" lang="en">English</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../it/" hreflang="it" lang="it">Italiano</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" aria-current="true">Português</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
       <nav aria-label="Rodapé"><a href="faq.html">Perguntas frequentes</a><a href="support.html">Ajuda</a><a href="https://github.com/Nico8324/emura/issues/new/choose" target="_blank" rel="noopener noreferrer">Relatar um problema</a><a href="privacy.html">Privacidade</a><a href="mailto:emura.support@icloud.com">Contato</a></nav>
       <p>O Emura não inclui jogos. Os jogos mostrados são fictícios.</p>
       <p>O Emura não é afiliado nem endossado pela Nintendo. Game Boy, Game Boy Color, Game Boy Advance, Nintendo DS e Nintendo 3DS são marcas comerciais da Nintendo.</p>

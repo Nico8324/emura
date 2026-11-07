@@ -18,6 +18,8 @@
   <link rel="alternate" hreflang="es" href="https://emuraapp.com/es/support.html">
   <link rel="alternate" hreflang="pt-BR" href="https://emuraapp.com/pt-BR/support.html">
   <link rel="alternate" hreflang="ja" href="https://emuraapp.com/ja/support.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://emuraapp.com/zh-Hans/support.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://emuraapp.com/zh-Hant/support.html">
   <link rel="alternate" hreflang="x-default" href="https://emuraapp.com/support.html">
   <!-- /i18n -->
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -312,7 +314,7 @@
     nav.langs a { text-decoration: none; color: var(--muted); }
     nav.langs a:hover, nav.langs a[aria-current="true"] { color: var(--ink); }
     nav.langs a[aria-current="true"] { font-weight: 600; }
-    h1, h2, h3, summary { word-break: keep-all; line-break: strict; }  /* Japanese: break between phrases, not inside words */
+    h1, h2, h3, summary { word-break: keep-all; line-break: strict; overflow-wrap: anywhere; }  /* Japanese: break between phrases, not inside words */
     footer nav { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 20px; }
     footer nav a { text-decoration: none; }
     footer nav a:hover { color: var(--ink); }
@@ -340,7 +342,7 @@
     .box .tag { margin: 0 0 10px; }
     .box.contact { display: flex; align-items: center; gap: 20px; }
     .box.contact img { width: 72px; height: 72px; border-radius: 16px; }
-    .box .address { color: var(--ink); font-weight: 600; font-size: 19px; }
+    .box .address { color: var(--ink); font-weight: 600; font-size: clamp(14px, 4.2vw, 19px); overflow-wrap: anywhere; }
     .box details:last-child { border-bottom: 0; }
     .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
     .grid .box { margin-bottom: 0; }
@@ -392,7 +394,7 @@
     <section class="box">
       <span class="tag">コミュニティ</span>
       <h2>質問と<wbr>提案</h2>
-      <p>質問にはプレイヤーや私たちがお答えします。アイデアにはほかの人が投票できます。</p>
+      <p>質問にはプレイヤーや私がお答えします。アイデアにはほかの人が投票できます。</p>
       <p><a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">r/EmuraApp で質問する →</a></p>
     </section>
   </div>
@@ -419,12 +421,12 @@
 
   <section class="box">
     <h2>Emura を<wbr>サポート</h2>
-    <p>すべての機種を無料で遊べます。サポーターには、ステートセーブ、より速い早送り、ゲーム機に iPhone と同じカラー、画面の光が加わります。サブスクリプションは、iPhone の「設定 › ユーザ名 › サブスクリプション」で管理できます。</p>
+    <p>すべての機種を無料で遊べます。サポーターには、再開、ステートセーブ、iCloud 同期、最大 8 つのプロフィール、より速い早送り、ゲーム機に iPhone と同じカラー、画面の光が加わります。サブスクリプションは、iPhone の「設定 › ユーザ名 › サブスクリプション」で管理できます。</p>
   </section>
 
   <section class="box">
     <h2>プライバシー</h2>
-    <p>Emura が自らあなたの情報を収集することはありません。問題の報告は、あなたが送信したときにだけ私たちに届きます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+    <p>Emura が自らあなたの情報を収集することはありません。問題の報告は、あなたが送信したときにだけ私に届きます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
   </section>
 
   <p class="note">メール、報告、ディスカッションで、ゲームファイルやそのリンクを絶対に共有しないでください。</p>
@@ -435,7 +437,7 @@
   <footer>
     <div class="wrap">
       <div class="follow"><p>Emura をフォロー</p><ul><li><a href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Reddit</a></li><li><a href="https://x.com/EmuraApp" target="_blank" rel="noopener noreferrer">X</a></li><li><a href="https://www.youtube.com/@EmuraApp" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="https://www.tiktok.com/@emuraapp" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><a href="https://www.instagram.com/emuraapp/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.threads.com/@emuraapp" target="_blank" rel="noopener noreferrer">Threads</a></li><li><a href="https://bsky.app/profile/emuraapp.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a></li></ul></div>
-      <nav class="langs" aria-label="言語"><span>言語</span><a href="../support.html" hreflang="en" lang="en">English</a><a href="../fr/support.html" hreflang="fr" lang="fr">Français</a><a href="../de/support.html" hreflang="de" lang="de">Deutsch</a><a href="../it/support.html" hreflang="it" lang="it">Italiano</a><a href="../es/support.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/support.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/support.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></nav>
+      <nav class="langs" aria-label="言語"><span>言語</span><a href="../support.html" hreflang="en" lang="en">English</a><a href="../fr/support.html" hreflang="fr" lang="fr">Français</a><a href="../de/support.html" hreflang="de" lang="de">Deutsch</a><a href="../it/support.html" hreflang="it" lang="it">Italiano</a><a href="../es/support.html" hreflang="es" lang="es">Español</a><a href="../pt-BR/support.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../ja/support.html" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="../zh-Hans/support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-Hant/support.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
       <nav aria-label="フッター"><a href="faq.html">よくある質問</a><a href="support.html">サポート</a><a href="https://github.com/Nico8324/emura/issues/new/choose" target="_blank" rel="noopener noreferrer">問題を報告</a><a href="privacy.html">プライバシー</a><a href="mailto:emura.support@icloud.com">お問い合わせ</a></nav>
       <p>Emura にゲームは含まれていません。掲載しているゲームは架空のものです。</p>
       <p>Emura は任天堂と提携しておらず、任天堂の承認を受けたものでもありません。Game Boy、Game Boy Color、Game Boy Advance、Nintendo DS、Nintendo 3DS は任天堂の商標です。</p>

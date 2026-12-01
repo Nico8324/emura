@@ -63,7 +63,9 @@
     .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--page) 82%, transparent); -webkit-backdrop-filter: saturate(1.8) blur(18px); backdrop-filter: saturate(1.8) blur(18px); border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
     .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
     .brand { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: -.02em; text-decoration: none; }
-    .brand img { width: 26px; height: 29px; object-fit: contain; }
+    .brand img { width: 37px; height: 14px; object-fit: contain; }
+    .brand .mark-dark, :root[data-theme="dark"] .brand .mark-light { display: none; }
+    :root[data-theme="dark"] .brand .mark-dark { display: block; }
     .top-actions { display: flex; align-items: center; gap: 8px; }
     .theme { width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; display: grid; place-items: center; }
     .theme:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
@@ -340,7 +342,7 @@
     .box a { color: var(--accent); }
     .box .tag { margin: 0 0 10px; }
     .box.contact { display: flex; align-items: center; gap: 20px; }
-    .box.contact img { width: 72px; height: 72px; border-radius: 16px; }
+    .box.contact img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 0 0 1px var(--line); }
     .box .address { color: var(--ink); font-weight: 600; font-size: clamp(14px, 4.2vw, 19px); overflow-wrap: anywhere; }
     .box details:last-child { border-bottom: 0; }
     .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
@@ -353,7 +355,7 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="./"><img src="../assets/emblem.png" alt="" width="26" height="29">Emura</a>
+      <a class="brand" href="./"><img class="mark-light" src="../assets/emblem.png" alt="" width="37" height="14"><img class="mark-dark" src="../assets/emblem-dark.png" alt="" width="37" height="14">Emura</a>
       <div class="top-actions">
         <a class="btn primary small" href="https://www.reddit.com/r/EmuraApp" target="_blank" rel="noopener noreferrer">Segui il progetto</a>
         <button class="theme" id="theme" type="button" aria-label="Passa al tema chiaro o scuro">

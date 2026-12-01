@@ -393,7 +393,7 @@
     </details>
     <details>
       <summary>Which files can I add?</summary>
-      <p><b>Game Boy</b> .gb, <b>Game Boy Color</b> .gbc, <b>Game Boy Advance</b> .gba, <b>DS</b> .nds, and <b>3DS</b> .3ds, .cci or .cxi. Zipped games need to be unzipped first: in Files, tap the zip.</p>
+      <p><b>Game Boy</b> .gb, <b>Game Boy Color</b> .gbc, <b>Game Boy Advance</b> .gba, <b>DS</b> .nds, and <b>3DS</b> .3ds, .cci, .cxi or .cia. Zipped games need to be unzipped first: in Files, tap the zip.</p>
     </details>
     <details>
       <summary>My 3DS game says it's encrypted.</summary>
@@ -401,7 +401,7 @@
     </details>
     <details>
       <summary>Can I add a 3DS game as a .cia?</summary>
-      <p>No: add the game as a decrypted .3ds, .cci or .cxi file. A .cia works only for a game's update or DLC.</p>
+      <p>Yes, if it's decrypted, like every 3DS game. A .cia can also hold a game's update or DLC: Emura then tells you to add it on the game's page, in Edit.</p>
     </details>
     <details>
       <summary>How do I add a 3DS game's update or DLC?</summary>
@@ -440,7 +440,11 @@
     </details>
     <details>
       <summary>Can I bring my saves from another app or my console?</summary>
-      <p>Yes, for free. On the game's page, tap Edit, then Import Save. Game Boy, Game Boy Advance and DS games take a .sav or .dsv file, and the other common DS save formats. For a 3DS game, import the save folder made by a 3DS save manager, or the files inside it. The save you replace is kept: Restore Previous Save puts it back. Export Save works the other way.</p>
+      <p>Yes, for free. On the game's page, tap Edit, then Import Save. Game Boy, Game Boy Advance and DS games take a .sav or .dsv file, and the other common DS save formats. For a 3DS game, import a .sav file exported from Emura or another emulator (a .3ds.sav file works as it is), an emulator's sdmc folder, the save folder made by a 3DS save manager, or the files inside it. The save you replace is kept: Restore Previous Save puts it back. Export Save gives you any game's save as one .sav file, a 3DS game's with its extra data.</p>
+    </details>
+    <details>
+      <summary>How do I move a 3DS save to another emulator?</summary>
+      <p>Export the save in Emura: you get one .sav file with the game's extra data. Some emulators want the file to end in .3ds.sav instead (Pokemon Sun.sav becomes Pokemon Sun.3ds.sav). Others keep saves in an sdmc folder: rename the file so it ends in .zip, open it, and copy what the unzipped sdmc folder holds into that emulator's sdmc folder, merging folders: in Finder, hold Option while you drag, then choose Merge. Never replace the emulator's sdmc folder, it holds your other games.</p>
     </details>
     <details>
       <summary>Can I use save states from another emulator?</summary>
@@ -493,7 +497,7 @@
     <h2>When something's wrong</h2>
     <details>
       <summary>A game won't start.</summary>
-      <p>Emura tells you why. Most often the game is encrypted (Emura plays decrypted games only), or the file is damaged or not a game for that console. For a 3DS game, check that it's a .3ds, .cci or .cxi, not a .cia. If it started before, remove its update or DLC in Edit, or use Restore Previous Save. Still stuck? Send a report.</p>
+      <p>Emura tells you why. Most often the game is encrypted (Emura plays decrypted games only), or the file is damaged or not a game for that console. For a 3DS game, check that it's a .3ds, .cci, .cxi or .cia holding the game itself, not its update or DLC. If it started before, remove its update or DLC in Edit, or use Restore Previous Save. Still stuck? Send a report.</p>
     </details>
     <details>
       <summary>A game has no cover.</summary>
@@ -540,7 +544,7 @@
     <h2>Subscriptions</h2>
     <details>
       <summary>Is Emura free?</summary>
-      <p>Yes: every console plays free, with no ads. Supporters keep Emura going and get save states, faster fast forward, their saves in iCloud on every iPhone and iPad they use, iPhone colors on the console and Screen Light. A free trial lets you try them first.</p>
+      <p>Yes: every console plays free, with no ads. Supporters keep Emura going and get Native+ for sharper games, save states, faster fast forward, their saves in iCloud on every iPhone and iPad they use, iPhone colors on the console and Screen Light. A free trial lets you try them first.</p>
     </details>
     <details>
       <summary>How do I restore or cancel my subscription?</summary>

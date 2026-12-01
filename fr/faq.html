@@ -393,7 +393,7 @@
     </details>
     <details>
       <summary>Quels fichiers puis-je ajouter ?</summary>
-      <p><b>Game Boy</b> .gb, <b>Game Boy Color</b> .gbc, <b>Game Boy Advance</b> .gba, <b>DS</b> .nds et <b>3DS</b> .3ds, .cci ou .cxi. Les jeux compressés doivent d’abord être décompressés : dans Fichiers, touchez le fichier zip.</p>
+      <p><b>Game Boy</b> .gb, <b>Game Boy Color</b> .gbc, <b>Game Boy Advance</b> .gba, <b>DS</b> .nds et <b>3DS</b> .3ds, .cci, .cxi ou .cia. Les jeux compressés doivent d’abord être décompressés : dans Fichiers, touchez le fichier zip.</p>
     </details>
     <details>
       <summary>Mon jeu 3DS est indiqué comme chiffré.</summary>
@@ -401,7 +401,7 @@
     </details>
     <details>
       <summary>Puis-je ajouter un jeu 3DS en .cia ?</summary>
-      <p>Non : ajoutez le jeu en fichier .3ds, .cci ou .cxi déchiffré. Un .cia ne sert que pour la mise à jour ou le DLC d’un jeu.</p>
+      <p>Oui, s’il est déchiffré, comme tout jeu 3DS. Un .cia peut aussi contenir la mise à jour ou le DLC d’un jeu : Emura vous indique alors de l’ajouter sur la page du jeu, dans Modifier.</p>
     </details>
     <details>
       <summary>Comment ajouter la mise à jour ou le DLC d’un jeu 3DS ?</summary>
@@ -440,7 +440,11 @@
     </details>
     <details>
       <summary>Puis-je récupérer mes sauvegardes d’une autre app ou de ma console ?</summary>
-      <p>Oui, gratuitement. Sur la page du jeu, touchez Modifier, puis Importer une sauvegarde. Les jeux Game Boy, Game Boy Advance et DS acceptent un fichier .sav ou .dsv, ainsi que les autres formats de sauvegarde DS courants. Pour un jeu 3DS, importez le dossier de sauvegarde créé par un gestionnaire de sauvegardes 3DS, ou les fichiers qu’il contient. La sauvegarde remplacée est conservée : Restaurer la sauvegarde précédente la remet en place. Exporter la sauvegarde fait le chemin inverse.</p>
+      <p>Oui, gratuitement. Sur la page du jeu, touchez Modifier, puis Importer une sauvegarde. Les jeux Game Boy, Game Boy Advance et DS acceptent un fichier .sav ou .dsv, ainsi que les autres formats de sauvegarde DS courants. Pour un jeu 3DS, importez un fichier .sav exporté depuis Emura ou un autre émulateur (un fichier .3ds.sav s’importe tel quel), le dossier sdmc d’un émulateur, le dossier de sauvegarde créé par un gestionnaire de sauvegardes 3DS, ou les fichiers qu’il contient. La sauvegarde remplacée est conservée : Restaurer la sauvegarde précédente la remet en place. Exporter la sauvegarde vous donne la sauvegarde de n’importe quel jeu en un seul fichier .sav ; celle d’un jeu 3DS avec ses données additionnelles.</p>
+    </details>
+    <details>
+      <summary>Comment transférer une sauvegarde 3DS vers un autre émulateur ?</summary>
+      <p>Exportez la sauvegarde dans Emura : vous obtenez un seul fichier .sav avec les données additionnelles du jeu. Certains émulateurs veulent un fichier qui se termine par .3ds.sav (Pokemon Sun.sav devient Pokemon Sun.3ds.sav). D’autres rangent les sauvegardes dans un dossier sdmc : renommez le fichier pour qu’il se termine par .zip, ouvrez-le, puis copiez le contenu du dossier sdmc décompressé dans le dossier sdmc de cet émulateur en fusionnant les dossiers : dans le Finder, maintenez Option pendant que vous faites glisser, puis choisissez Fusionner. Ne remplacez jamais le dossier sdmc de l’émulateur : il contient vos autres jeux.</p>
     </details>
     <details>
       <summary>Puis-je utiliser des sauvegardes instantanées d’un autre émulateur ?</summary>
@@ -493,7 +497,7 @@
     <h2>Quand quelque chose ne va pas</h2>
     <details>
       <summary>Un jeu ne démarre pas.</summary>
-      <p>Emura vous dit pourquoi. Le plus souvent, le jeu est chiffré (Emura ne lit que les jeux déchiffrés), ou le fichier est abîmé ou n’est pas un jeu pour cette console. Pour un jeu 3DS, vérifiez qu’il s’agit d’un .3ds, .cci ou .cxi, pas d’un .cia. S’il démarrait avant, retirez sa mise à jour ou son DLC dans Modifier, ou utilisez Restaurer la sauvegarde précédente. Toujours bloqué ? Envoyez un signalement.</p>
+      <p>Emura vous dit pourquoi. Le plus souvent, le jeu est chiffré (Emura ne lit que les jeux déchiffrés), ou le fichier est abîmé ou n’est pas un jeu pour cette console. Pour un jeu 3DS, vérifiez qu’il s’agit d’un .3ds, .cci, .cxi ou .cia contenant le jeu lui-même, pas sa mise à jour ni son DLC. S’il démarrait avant, retirez sa mise à jour ou son DLC dans Modifier, ou utilisez Restaurer la sauvegarde précédente. Toujours bloqué ? Envoyez un signalement.</p>
     </details>
     <details>
       <summary>Un jeu n’a pas de jaquette.</summary>
@@ -540,7 +544,7 @@
     <h2>Abonnements</h2>
     <details>
       <summary>Emura est-il gratuit ?</summary>
-      <p>Oui : toutes les consoles sont gratuites, sans pub. Les soutiens font vivre Emura et profitent des sauvegardes instantanées, d’une avance rapide plus rapide, de leurs sauvegardes dans iCloud sur chaque iPhone et iPad qu’ils utilisent, des couleurs d’iPhone sur la console et de la Lumière de l’écran. Un essai gratuit permet de tout essayer d’abord.</p>
+      <p>Oui : toutes les consoles sont gratuites, sans pub. Les soutiens font vivre Emura et profitent de Native+ pour des jeux plus nets, des sauvegardes instantanées, d’une avance rapide plus rapide, de leurs sauvegardes dans iCloud sur chaque iPhone et iPad qu’ils utilisent, des couleurs d’iPhone sur la console et de la Lumière de l’écran. Un essai gratuit permet de tout essayer d’abord.</p>
     </details>
     <details>
       <summary>Comment restaurer ou résilier mon abonnement ?</summary>

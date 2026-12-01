@@ -393,7 +393,7 @@
     </details>
     <details>
       <summary>Quais arquivos posso adicionar?</summary>
-      <p><b>Game Boy</b> .gb, <b>Game Boy Color</b> .gbc, <b>Game Boy Advance</b> .gba, <b>DS</b> .nds e <b>3DS</b> .3ds, .cci ou .cxi. Jogos compactados precisam ser descompactados antes: no Arquivos, toque no zip.</p>
+      <p><b>Game Boy</b> .gb, <b>Game Boy Color</b> .gbc, <b>Game Boy Advance</b> .gba, <b>DS</b> .nds e <b>3DS</b> .3ds, .cci, .cxi ou .cia. Jogos compactados precisam ser descompactados antes: no Arquivos, toque no zip.</p>
     </details>
     <details>
       <summary>Meu jogo de 3DS diz que está criptografado.</summary>
@@ -401,7 +401,7 @@
     </details>
     <details>
       <summary>Posso adicionar um jogo de 3DS em .cia?</summary>
-      <p>Não: adicione o jogo como arquivo .3ds, .cci ou .cxi descriptografado. Um .cia só serve para a atualização ou o DLC de um jogo.</p>
+      <p>Sim, se estiver descriptografado, como todo jogo de 3DS. Um .cia também pode conter a atualização ou o DLC de um jogo: nesse caso o Emura avisa para adicioná-lo na página do jogo, em Editar.</p>
     </details>
     <details>
       <summary>Como adiciono uma atualização ou um DLC de um jogo de 3DS?</summary>
@@ -440,7 +440,11 @@
     </details>
     <details>
       <summary>Posso trazer meus saves de outro app ou do meu console?</summary>
-      <p>Sim, de graça. Na página do jogo, toque em Editar e depois em Importar save. Jogos de Game Boy, Game Boy Advance e DS aceitam um arquivo .sav ou .dsv, e os outros formatos de save de DS mais comuns. Para um jogo de 3DS, importe a pasta de save criada por um gerenciador de saves do 3DS, ou os arquivos dentro dela. O save substituído é guardado: Restaurar save anterior o traz de volta. Exportar save faz o caminho inverso.</p>
+      <p>Sim, de graça. Na página do jogo, toque em Editar e depois em Importar save. Jogos de Game Boy, Game Boy Advance e DS aceitam um arquivo .sav ou .dsv, e os outros formatos de save de DS mais comuns. Para um jogo de 3DS, importe um arquivo .sav exportado do Emura ou de outro emulador (um arquivo .3ds.sav é importado como está), a pasta sdmc de um emulador, a pasta de save criada por um gerenciador de saves do 3DS, ou os arquivos dentro dela. O save substituído é guardado: Restaurar save anterior o traz de volta. Exportar save entrega o save de qualquer jogo em um único arquivo .sav; o de um jogo de 3DS, com seus dados adicionais.</p>
+    </details>
+    <details>
+      <summary>Como levo um save de 3DS para outro emulador?</summary>
+      <p>Exporte o save no Emura: você recebe um único arquivo .sav com os dados adicionais do jogo. Alguns emuladores querem um arquivo que termine em .3ds.sav (Pokemon Sun.sav vira Pokemon Sun.3ds.sav). Outros guardam os saves numa pasta sdmc: renomeie o arquivo para que termine em .zip, abra-o e copie o conteúdo da pasta sdmc descompactada para a pasta sdmc desse emulador, mesclando as pastas: no Finder, segure Option enquanto arrasta e escolha Mesclar. Nunca substitua a pasta sdmc do emulador: ela guarda seus outros jogos.</p>
     </details>
     <details>
       <summary>Posso usar estados salvos de outro emulador?</summary>
@@ -493,7 +497,7 @@
     <h2>Quando algo dá errado</h2>
     <details>
       <summary>Um jogo não inicia.</summary>
-      <p>O Emura diz o motivo. Quase sempre o jogo está criptografado (o Emura só roda jogos descriptografados), ou o arquivo está danificado ou não é um jogo daquele console. Se for de 3DS, confira se é .3ds, .cci ou .cxi, não .cia. Se ele iniciava antes, remova a atualização ou o DLC em Editar, ou use Restaurar save anterior. Ainda não funciona? Envie um relatório.</p>
+      <p>O Emura diz o motivo. Quase sempre o jogo está criptografado (o Emura só roda jogos descriptografados), ou o arquivo está danificado ou não é um jogo daquele console. Se for de 3DS, confira se é um .3ds, .cci, .cxi ou .cia com o próprio jogo, não a atualização ou o DLC dele. Se ele iniciava antes, remova a atualização ou o DLC em Editar, ou use Restaurar save anterior. Ainda não funciona? Envie um relatório.</p>
     </details>
     <details>
       <summary>Um jogo está sem capa.</summary>
@@ -540,7 +544,7 @@
     <h2>Assinaturas</h2>
     <details>
       <summary>O Emura é grátis?</summary>
-      <p>Sim: todos os consoles são grátis, sem anúncios. Quem apoia o Emura ajuda o app a continuar e ganha estados salvos, avanço rápido mais rápido, os saves no iCloud em todo iPhone e iPad que usar, cores de iPhone no console e Luz de Tela. Com um teste grátis você pode experimentar antes.</p>
+      <p>Sim: todos os consoles são grátis, sem anúncios. Quem apoia o Emura ajuda o app a continuar e ganha Native+ para jogos mais nítidos, estados salvos, avanço rápido mais rápido, os saves no iCloud em todo iPhone e iPad que usar, cores de iPhone no console e Luz de Tela. Com um teste grátis você pode experimentar antes.</p>
     </details>
     <details>
       <summary>Como restauro ou cancelo minha assinatura?</summary>

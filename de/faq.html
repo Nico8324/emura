@@ -393,7 +393,7 @@
     </details>
     <details>
       <summary>Welche Dateien kann ich hinzufügen?</summary>
-      <p><b>Game Boy</b> .gb, <b>Game Boy Color</b> .gbc, <b>Game Boy Advance</b> .gba, <b>DS</b> .nds und <b>3DS</b> .3ds, .cci oder .cxi. Gezippte Spiele musst du zuerst entpacken: Tippe in der Dateien-App auf die ZIP-Datei.</p>
+      <p><b>Game Boy</b> .gb, <b>Game Boy Color</b> .gbc, <b>Game Boy Advance</b> .gba, <b>DS</b> .nds und <b>3DS</b> .3ds, .cci, .cxi oder .cia. Gezippte Spiele musst du zuerst entpacken: Tippe in der Dateien-App auf die ZIP-Datei.</p>
     </details>
     <details>
       <summary>Mein 3DS-Spiel ist angeblich verschlüsselt.</summary>
@@ -401,7 +401,7 @@
     </details>
     <details>
       <summary>Kann ich ein 3DS-Spiel als .cia hinzufügen?</summary>
-      <p>Nein: Füg das Spiel als entschlüsselte .3ds-, .cci- oder .cxi-Datei hinzu. Eine .cia funktioniert nur für das Update oder den DLC eines Spiels.</p>
+      <p>Ja, wenn sie entschlüsselt ist, wie jedes 3DS-Spiel. Eine .cia kann auch das Update oder den DLC eines Spiels enthalten: Dann sagt dir Emura, dass du sie auf der Seite des Spiels unter „Bearbeiten“ hinzufügst.</p>
     </details>
     <details>
       <summary>Wie füge ich ein Update oder DLC für ein 3DS-Spiel hinzu?</summary>
@@ -440,7 +440,11 @@
     </details>
     <details>
       <summary>Kann ich meine Spielstände aus einer anderen App oder von meiner Konsole mitnehmen?</summary>
-      <p>Ja, kostenlos. Tippe auf der Seite des Spiels auf „Bearbeiten“ und dann auf „Spielstand importieren“. Spiele für Game Boy, Game Boy Advance und DS nehmen eine .sav- oder .dsv-Datei und die anderen gängigen DS-Speicherformate. Für ein 3DS-Spiel importierst du den Speicherordner eines 3DS-Spielstandmanagers oder die Dateien darin. Der ersetzte Spielstand bleibt erhalten: „Vorherigen Spielstand wiederherstellen“ holt ihn zurück. „Spielstand exportieren“ geht den umgekehrten Weg.</p>
+      <p>Ja, kostenlos. Tippe auf der Seite des Spiels auf „Bearbeiten“ und dann auf „Spielstand importieren“. Spiele für Game Boy, Game Boy Advance und DS nehmen eine .sav- oder .dsv-Datei und die anderen gängigen DS-Speicherformate. Für ein 3DS-Spiel importierst du eine aus Emura oder einem anderen Emulator exportierte .sav-Datei (eine .3ds.sav-Datei so, wie sie ist), den sdmc-Ordner eines Emulators, den Speicherordner eines 3DS-Spielstandmanagers oder die Dateien darin. Der ersetzte Spielstand bleibt erhalten: „Vorherigen Spielstand wiederherstellen“ holt ihn zurück. „Spielstand exportieren“ gibt dir den Spielstand jedes Spiels als eine .sav-Datei, bei einem 3DS-Spiel mit seinen Zusatzdaten.</p>
+    </details>
+    <details>
+      <summary>Wie bringe ich einen 3DS-Spielstand zu einem anderen Emulator?</summary>
+      <p>Exportiere den Spielstand in Emura: Du bekommst eine .sav-Datei mit den Zusatzdaten des Spiels. Manche Emulatoren wollen eine Datei, die auf .3ds.sav endet (aus Pokemon Sun.sav wird Pokemon Sun.3ds.sav). Andere bewahren Spielstände in einem sdmc-Ordner auf: Benenne die Datei so um, dass sie auf .zip endet, öffne sie und kopiere den Inhalt des entpackten sdmc-Ordners in den sdmc-Ordner dieses Emulators, wobei du die Ordner zusammenführst: Halte im Finder beim Ziehen die Wahltaste gedrückt und wähle dann „Zusammenführen“. Ersetze nie den sdmc-Ordner des Emulators, er enthält deine anderen Spiele.</p>
     </details>
     <details>
       <summary>Kann ich Speicherstände aus einem anderen Emulator nutzen?</summary>
@@ -493,7 +497,7 @@
     <h2>Wenn etwas nicht stimmt</h2>
     <details>
       <summary>Ein Spiel startet nicht.</summary>
-      <p>Emura sagt dir, warum. Meistens ist das Spiel verschlüsselt (Emura spielt nur entschlüsselte Spiele), oder die Datei ist beschädigt oder kein Spiel für diese Konsole. Prüf bei einem 3DS-Spiel, dass es eine .3ds-, .cci- oder .cxi-Datei ist, keine .cia. Wenn es vorher lief, entfern sein Update oder seinen DLC unter „Bearbeiten“ oder nutze „Vorherigen Spielstand wiederherstellen“. Klappt es immer noch nicht? Schick einen Bericht.</p>
+      <p>Emura sagt dir, warum. Meistens ist das Spiel verschlüsselt (Emura spielt nur entschlüsselte Spiele), oder die Datei ist beschädigt oder kein Spiel für diese Konsole. Prüf bei einem 3DS-Spiel, dass es eine .3ds-, .cci-, .cxi- oder .cia-Datei mit dem Spiel selbst ist, nicht mit seinem Update oder DLC. Wenn es vorher lief, entfern sein Update oder seinen DLC unter „Bearbeiten“ oder nutze „Vorherigen Spielstand wiederherstellen“. Klappt es immer noch nicht? Schick einen Bericht.</p>
     </details>
     <details>
       <summary>Ein Spiel hat kein Cover.</summary>
@@ -540,7 +544,7 @@
     <h2>Abos</h2>
     <details>
       <summary>Ist Emura kostenlos?</summary>
-      <p>Ja: Jede Konsole ist kostenlos spielbar, ohne Werbung. Unterstützer halten Emura am Laufen und bekommen Spielstände, schnelleres Vorspulen, ihre Speicherdaten in iCloud auf jedem iPhone und iPad, das sie nutzen, iPhone-Farben auf der Konsole und Bildschirmlicht. Mit einer kostenlosen Testphase kannst du alles zuerst ausprobieren.</p>
+      <p>Ja: Jede Konsole ist kostenlos spielbar, ohne Werbung. Unterstützer halten Emura am Laufen und bekommen Native+ für schärfere Spiele, Spielstände, schnelleres Vorspulen, ihre Speicherdaten in iCloud auf jedem iPhone und iPad, das sie nutzen, iPhone-Farben auf der Konsole und Bildschirmlicht. Mit einer kostenlosen Testphase kannst du alles zuerst ausprobieren.</p>
     </details>
     <details>
       <summary>Wie stelle ich mein Abo wieder her oder kündige es?</summary>

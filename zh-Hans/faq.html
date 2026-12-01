@@ -394,7 +394,7 @@
     </details>
     <details>
       <summary>我可以添加哪些文件？</summary>
-      <p><b>Game Boy</b> .gb、<b>Game Boy Color</b> .gbc、<b>Game Boy Advance</b> .gba、<b>DS</b> .nds，以及 <b>3DS</b> .3ds、.cci 或 .cxi。压缩成 zip 的游戏需要先解压：在“文件”中轻点 zip 文件即可。</p>
+      <p><b>Game Boy</b> .gb、<b>Game Boy Color</b> .gbc、<b>Game Boy Advance</b> .gba、<b>DS</b> .nds，以及 <b>3DS</b> .3ds、.cci、.cxi 或 .cia。压缩成 zip 的游戏需要先解压：在“文件”中轻点 zip 文件即可。</p>
     </details>
     <details>
       <summary>我的 3DS 游戏提示已加密。</summary>
@@ -402,7 +402,7 @@
     </details>
     <details>
       <summary>可以用 .cia 格式添加 3DS 游戏吗？</summary>
-      <p>不可以：请以已解密的 .3ds、.cci 或 .cxi 文件添加游戏。.cia 只能用于游戏的更新或 DLC。</p>
+      <p>可以，只要它已解密，和所有 3DS 游戏一样。.cia 也可能装的是游戏的更新或 DLC：这时 Emura 会提示你到游戏页面的“编辑”中添加。</p>
     </details>
     <details>
       <summary>如何添加 3DS 游戏的更新或 DLC？</summary>
@@ -441,7 +441,11 @@
     </details>
     <details>
       <summary>可以把其他 App 或主机上的存档带过来吗？</summary>
-      <p>可以，而且免费。在游戏页面上轻点“编辑”，然后轻点“导入存档”。Game Boy、Game Boy Advance 和 DS 游戏支持 .sav 或 .dsv 文件，以及其他常见的 DS 存档格式。3DS 游戏请导入 3DS 存档管理器制作的存档文件夹，或其中的文件。被替换的存档会保留：“恢复上一个存档”可将其找回。“导出存档”则用于反向操作。</p>
+      <p>可以，而且免费。在游戏页面上轻点“编辑”，然后轻点“导入存档”。Game Boy、Game Boy Advance 和 DS 游戏支持 .sav 或 .dsv 文件，以及其他常见的 DS 存档格式。3DS 游戏请导入从 Emura 或其他模拟器导出的 .sav 文件（.3ds.sav 文件可直接导入）、模拟器的 sdmc 文件夹、3DS 存档管理器制作的存档文件夹，或其中的文件。被替换的存档会保留：“恢复上一个存档”可将其找回。“导出存档”会把任何游戏的存档导出为一个 .sav 文件；3DS 游戏的存档还包含其附加数据。</p>
+    </details>
+    <details>
+      <summary>如何把 3DS 存档转到其他模拟器？</summary>
+      <p>在 Emura 中导出存档，会得到一个包含游戏附加数据的 .sav 文件。有些模拟器需要以 .3ds.sav 结尾的文件（Pokemon Sun.sav 改为 Pokemon Sun.3ds.sav）。有些模拟器把存档放在 sdmc 文件夹中：把文件重命名为以 .zip 结尾，然后打开它，再把解压出的 sdmc 文件夹中的内容拷贝到该模拟器的 sdmc 文件夹中，并合并文件夹：在“访达”中拖移时按住 Option 键，然后选择“合并”。切勿替换模拟器的 sdmc 文件夹，其中有你的其他游戏。</p>
     </details>
     <details>
       <summary>可以使用其他模拟器的即时存档吗？</summary>
@@ -494,7 +498,7 @@
     <h2>出问题时</h2>
     <details>
       <summary>游戏无法启动。</summary>
-      <p>Emura 会告诉你原因。最常见的情况是游戏已加密（Emura 只能运行已解密的游戏），或文件已损坏、不是该主机的游戏。如果是 3DS 游戏，请确认它是 .3ds、.cci 或 .cxi，而不是 .cia。如果它以前能启动，请在“编辑”中移除它的更新或 DLC，或使用“恢复上一个存档”。还是不行？请发送报告。</p>
+      <p>Emura 会告诉你原因。最常见的情况是游戏已加密（Emura 只能运行已解密的游戏），或文件已损坏、不是该主机的游戏。如果是 3DS 游戏，请确认它是装有游戏本体的 .3ds、.cci、.cxi 或 .cia，而不是它的更新或 DLC。如果它以前能启动，请在“编辑”中移除它的更新或 DLC，或使用“恢复上一个存档”。还是不行？请发送报告。</p>
     </details>
     <details>
       <summary>游戏没有封面。</summary>
@@ -541,7 +545,7 @@
     <h2>订阅</h2>
     <details>
       <summary>Emura 免费吗？</summary>
-      <p>是的：所有主机都可免费游玩，没有广告。支持者让 Emura 继续前进，并获得即时存档、更快的快进、在自己使用的每台 iPhone 和 iPad 上通过 iCloud 同步的存档、主机上的 iPhone 配色，以及屏幕光效。免费试用让你可以先体验这些功能。</p>
+      <p>是的：所有主机都可免费游玩，没有广告。支持者让 Emura 继续前进，并获得让游戏更清晰的 Native+、即时存档、更快的快进、在自己使用的每台 iPhone 和 iPad 上通过 iCloud 同步的存档、主机上的 iPhone 配色，以及屏幕光效。免费试用让你可以先体验这些功能。</p>
     </details>
     <details>
       <summary>如何恢复或取消订阅？</summary>

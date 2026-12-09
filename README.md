@@ -39,7 +39,7 @@ This repository is Emura's home for support: help pages, problem reports and dis
 - **Five consoles, one app:** Game Boy, Game Boy Color, Game Boy Advance, DS and 3DS, on their own emulators written for the iPhone.
 - **Your library, looking its best:** each game's real box, title screen and screenshot, its details and, for DS and 3DS games, a description in six languages.
 - **Pick up where you left off:** for supporters, Play reopens every game where you stopped.
-- **Play your way:** game controllers and keyboards, and .deltaskin skins, free.
+- **Play your way:** game controllers and keyboards, .deltaskin skins, and Overlay Controls, the buttons drawn over a full-screen game, free.
 - **The consoles' own tricks:** the DS's lid and two screens, and the 3DS's step counter.
 - **Every system plays free.** Supporters get save states, faster fast forward, their iPhone's colors and Screen Light.
 - **Emura collects nothing about you by itself:** no account, no ads, no tracking. [Privacy policy](https://emuraapp.com/privacy.html).
